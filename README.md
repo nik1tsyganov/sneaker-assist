@@ -38,4 +38,4 @@ Contributions, issues, and feature requests are welcome. Feel free to check issu
 ## Author
 Nikita Tsyganov
 
-For any additional information, feel free to contact me at tsyganov.nikita@gmail.com
+For any additional information, open an issue on GitHub.
